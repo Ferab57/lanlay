@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inicio | Lanlay</title>
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="stylesheet" href="css/pie.css">
+  <link rel="icon" type="image/svg+xml" href="iconos/favicon.svg">
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="cabecera">
+  <div class="contenedor barra">
+    <a class="marca" href="index.html">Lanlay</a>
+    <input class="casilla-menu" type="checkbox" id="abrir" aria-label="Abrir o cerrar el menú">
+    <label class="hamburguesa" for="abrir">☰</label>
+    <nav aria-label="Navegación principal">
+      <ul class="menu">
+        <li><a href="index.html#que-es">Qué es</a></li>
+        <li><a href="index.html#riesgo">Mapa de riesgo</a></li>
+        <li>
+          <details class="desplegable">
+            <summary>Prevención</summary>
+            <ul class="submenu">
+              <li><a href="index.html#prevencion">Tres pasos</a></li>
+              <li><a href="recursos.html#video" target="_self">Video</a></li>
+              <li><a href="recursos.html#guia" target="_self">Guía de la mochila</a></li>
+            </ul>
+          </details>
+        </li>
+        <li><a href="index.html#comunidad">Comunidad</a></li>
+        <li><a class="boton contorno" href="index.html#comunidad">Ingresar</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="contenido">
+  <section id="inicio" class="presentacion">
+    <div class="contenedor dos-columnas hero">
+      <div>
+        <h1>Conoce El Niño.<br>Prepárate a tiempo.</h1>
+        <p>Lanlay te informa, te alerta y te ayuda a proteger a tu familia frente al Fenómeno El Niño.</p>
+        <a class="boton" href="#riesgo">Ver mi nivel de riesgo</a>
+        <a class="boton contorno" href="recursos.html" target="_self">Aprende más</a>
+      </div>
+      <figure class="postal"><img class="foto" src="imagenes/el-nino.jpg" alt="Imagen satelital de la temperatura del mar durante El Niño" width="1000" height="600"></figure>
+    </div>
+    <div class="contenedor tarjetas estado">
+      <article class="tarjeta"><p class="etiqueta">Nivel de alerta actual</p><h3>MODERADO</h3><p class="nota">Actualizado hoy, 8:00 a. m.</p></article>
+      <article class="tarjeta"><p class="etiqueta">Temperatura del mar</p><h3>+1.8 °C sobre lo normal</h3><p class="nota">Costa norte del Perú</p></article>
+      <article class="tarjeta"><p class="etiqueta">Regiones en vigilancia</p><h3>7 regiones</h3><p class="nota">Piura, Tumbes, Lambayeque y más</p></article>
+    </div>
+  </section>
+  <section id="que-es" class="seccion contenedor dos-columnas">
+    <img class="foto" src="imagenes/prevencion.jpg" alt="Comunidad costera preparándose ante lluvias intensas" width="1000" height="667" loading="lazy">
+    <div>
+      <p class="etiqueta">El problema que resolvemos</p>
+      <h2>Muchas familias se enteran tarde.</h2>
+      <p>El Fenómeno El Niño calienta el mar y trae lluvias intensas, huaicos e inundaciones a la costa del Perú. Muchas familias no saben cuándo llegará ni cómo prepararse.</p>
+      <p>Lanlay reúne en una sola web la información, el nivel de alerta de tu región y los pasos para proteger a tu familia.</p>
+      <a class="boton" href="#prevencion">Ver cómo prepararme</a>
+    </div>
+  </section>
+  <section id="riesgo" class="seccion fondo"><div class="contenedor">
+    <p class="etiqueta">Mapa de riesgo</p><h2>¿En qué región vives?</h2><p>Elige una región y revisa su nivel de riesgo de ejemplo.</p>
+    <fieldset class="orientador"><legend>Región</legend>
+      <input type="radio" name="region" id="piura" checked><label for="piura">Piura</label>
+      <input type="radio" name="region" id="tumbes"><label for="tumbes">Tumbes</label>
+      <input type="radio" name="region" id="lambayeque"><label for="lambayeque">Lambayeque</label>
+      <div class="resultados">
+        <div class="respuesta piura"><p class="etiqueta">Riesgo alto</p><h3>Piura</h3><p>Zonas cercanas a ríos y quebradas con posibles desbordes. Revisa tu ruta de evacuación.</p></div>
+        <div class="respuesta tumbes"><p class="etiqueta">Riesgo moderado</p><h3>Tumbes</h3><p>Lluvias intensas posibles en la costa. Mantén lista tu mochila de emergencia.</p></div>
+        <div class="respuesta lambayeque"><p class="etiqueta">Riesgo moderado</p><h3>Lambayeque</h3><p>Vigilancia por aumento de temperatura del mar. Infórmate con las alertas oficiales.</p></div>
+        <a class="boton" href="#comunidad">Quiero recibir alertas</a>
+      </div>
+    </fieldset>
+    <p class="nota">Datos de ejemplo para un proyecto académico.</p>
+  </div></section>
+  <section id="prevencion" class="seccion contenedor">
+    <h2>Prepararte es más fácil de lo que crees</h2><p>Tres pasos para estar listo antes de que llegue.</p>
+    <div class="tarjetas">
+      <article class="tarjeta"><span class="numero">1</span><h3>Infórmate</h3><p>Conoce qué es El Niño y cómo puede afectar tu zona.</p></article>
+      <article class="tarjeta"><span class="numero">2</span><h3>Ubica tu riesgo</h3><p>Consulta el mapa y revisa el nivel de peligro en tu región.</p></article>
+      <article class="tarjeta"><span class="numero">3</span><h3>Crea tu plan</h3><p>Arma tu mochila de emergencia y define tu ruta de evacuación.</p></article>
+    </div>
+  </section>
+  <section class="llamado">
+    <div class="contenedor">
+      <div><h2>Prevenir hoy cuesta menos que lamentar mañana.</h2><p>Las comunidades preparadas reducen daños y protegen vidas.</p></div>
+      <a class="boton" href="#comunidad">Crear mi plan familiar</a>
+    </div>
+  </section>
+  <section id="comunidad" class="seccion fondo"><div class="contenedor dos-columnas">
+    <div><p class="etiqueta">Comunidad</p><h2>Recibe alertas y crea tu plan.</h2><p>Completa el formulario para probar el recorrido de registro. En un servicio real recibirías avisos de tu región.</p><p class="nota">Esta práctica no guarda datos. No ingreses información personal real.</p></div>
+    <form action="confirmacion.html" method="get" class="formulario">
+      <label for="nombre">Nombre de prueba</label><input id="nombre" type="text" required maxlength="60" placeholder="Ejemplo: Ana" autocomplete="off">
+      <label for="correo">Correo de prueba</label><input id="correo" type="email" required placeholder="ana@example.com" autocomplete="off">
+      <label for="zona">Tu región</label><select id="zona" required><option value="">Selecciona una región</option><option>Piura</option><option>Tumbes</option><option>Lambayeque</option></select>
+      <label>Cómo quieres recibir alertas</label>
+      <div><input id="alerta-correo" type="radio" name="alerta" checked> <label for="alerta-correo">Por correo</label> <input id="alerta-mensaje" type="radio" name="alerta"> <label for="alerta-mensaje">Por mensaje</label></div>
+      <div><input id="acepto" type="checkbox" required> <label for="acepto">Entiendo que es una simulación.</label></div>
+      <button type="submit" class="boton">Crear mi plan familiar</button>
+    </form>
+  </div></section>
+</main>
+<section id="footer">
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <img src="iconos/favicon.svg" alt="Logo de Lanlay" class="footer-logo" width="60" height="60">
+        <p>Lanlay</p>
+        <small>© 2026 Lanlay. Proyecto académico.</small>
+      </div>
+      <div class="footer-links">
+        <h4>Legal</h4>
+        <a href="documentos/LEY29733.pdf" target="_blank" rel="noopener noreferrer">Ley 29733 · Protección de Datos Personales</a>
+        <a href="recursos.html" target="_self">Video y guía</a>
+      </div>
+      <div class="footer-social">
+        <h4>Síguenos</h4>
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://x.com/" target="_blank" rel="noopener noreferrer">X</a>
+      </div>
+    </div>
+  </footer>
+</section>
+</body>
+</html>

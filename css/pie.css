@@ -1,0 +1,9 @@
+@import url("https://fonts.googleapis.com/css2?family=Lora:wght@400;700&display=swap");
+.footer { background-color: #0b3d5c; color: #ffffff; padding: 2rem 1rem; font-family: "Lora", serif; font-weight: 400; }
+.footer-container { display: flex; flex-direction: row; justify-content: space-between; flex-wrap: wrap; max-width: 1120px; margin: auto; gap: 2rem; }
+.footer-brand { flex: 1; min-width: 200px; }
+.footer-logo { width: 60px; height: auto; margin-bottom: .5rem; }
+.footer-links { flex: 1; min-width: 200px; }
+.footer-links a, .footer-social a { display: block; color: #ffffff; text-decoration: none; margin: .3rem 0; }
+.footer-links a:hover, .footer-social a:hover { color: #f59e0b; }
+.footer-social { flex: 1; min-width: 200px; }
